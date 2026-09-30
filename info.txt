@@ -1,0 +1,7 @@
+Iniciar API
+
+npm run api
+
+Iniciar React/Frontend
+
+npm run dev
