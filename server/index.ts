@@ -39,7 +39,7 @@ app.get('/api/dashboard', async (_request, response) => {
     response.json({ infraestructura, empleados });
   } catch (error) {
     console.error('Dashboard query failed:', error);
-    response.status(503).json({ error: 'No fue posible leer las tablas de MySQL. Ejecuta database/schema.sql y revisa el archivo .env.' });
+    response.status(503).json({ error: 'No fue posible leer las tablas de MySQL. Verifica que el esquema de la base esté creado y revisa el archivo .env.' });
   }
 });
 

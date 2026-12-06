@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 config.ts
 .env
+
+# Nunca versionar SQL: lo aplica infraestructura directamente en la base
+*.sql
